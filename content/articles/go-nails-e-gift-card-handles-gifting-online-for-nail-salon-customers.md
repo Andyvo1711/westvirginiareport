@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-handles-gifting-online-for-nail-salon-customers"
 excerpt: "Online gifting gives nail salon customers convenience and gives owners better cash timing, loyalty support and new customer exposure."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
