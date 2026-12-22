@@ -16,6 +16,8 @@ An online gift keeps the thought and drops the hassle, a help when the recipient
 
 Go Nails offers the E-Gift Card, a digital gift card for nail salons.
 
+Why wait for the December rush? Noting a thoughtful present in June means one less decision to make later.
+
 ## A Treat in Their Own Time
 
 The recipient can enjoy a manicure, pedicure or favorite ritual whenever comfort is needed.
