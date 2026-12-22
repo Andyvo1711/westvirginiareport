@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Helps Distance Givers Share a Beauty Treat"
 slug: "go-nails-e-gift-card-helps-distance-givers-share-a-beauty-treat"
 excerpt: "A beauty and self-care treat bought online can be a caring present when shopping in person is not appealing."
 category: "business"
-date: "2026-12-17"
+date: "2026-06-12"
 image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
